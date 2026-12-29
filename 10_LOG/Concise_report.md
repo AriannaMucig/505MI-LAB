@@ -1,4 +1,4 @@
-# Concise Incident Report — "Easy as 123"
+# Concise Incident Report - "Easy as 123"
 
 The investigation of the network traffic captured between February 28, 2026 (19:55:06 UTC) and March 1, 2026 (00:16:30 UTC) provides strong evidence of a Windows workstation compromise consistent with NetSupport Manager RAT activity. 
 
