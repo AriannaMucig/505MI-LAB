@@ -2,7 +2,7 @@
 
 This report documents the activities completed for the SEEDLabs Cross-Site Scripting (XSS) Attack Lab.
 
-## Tools & Environment
+## Tools and Environment
 * SEEDLabs SQL Injection: Docker containers` www-10.9.0.5` and `mysql-10.9.0.6` built from `Labsetup.zip` (SEEDLabs website) [da controllare]
 * Docker version 29.8.2
 * BURP Suite Proxy v2026.12.4
@@ -35,11 +35,11 @@ samy     | seedsamy
 3. Write `<script>alert('XSS');</script>` in the field of Brief description
 4. Save the changes
 
+![alt text](screen03.png)
+
 >[!NOTE]
 >Because Elgg's built-in XSS countermeasures (`HTMLawed` and `htmlspecialchars()`) are intentionally disabled in this lab, the browser interprets the injected `<script>` tag as executable code.
 Any user who views Alice's profile, also without login, will see the alert window.
-
-![alt text](screen03.png)
 
 **External Script Approach:**
 To run a long JavaScript it is possible to store the JavaScript program in a standalone file.
