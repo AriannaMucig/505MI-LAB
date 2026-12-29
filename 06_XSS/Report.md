@@ -72,7 +72,7 @@ Any user who views Alice's profile will fetch and execute the external script, d
 ![alt text](screen04.png)
 
 ### Task 2: Posting a Malicious Message to Display Cookies
->Display the victim's session cookies in an alert window using document.cookie
+>Display the victim's session cookies in an alert window using `document.cookie`
 
 1. Login as `Alice` with the password `seedalice`
 2. Go to the `Edit profile` page
