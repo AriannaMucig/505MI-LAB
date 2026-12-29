@@ -394,6 +394,3 @@ How to prevent:
 * MITRE – CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection').
 
 * PHP Manual – mysqli::query, mysqli::multi_query, and Prepared Statements.
-
-> **AI Usage**
->An AI language model (Gemini) was used to assist with proofreading, grammatical editing, and refining the academic English and structure of this report
