@@ -483,6 +483,7 @@ header($cspheader);
 
 Clicking the Click me button triggers the popup only on `www.example32a.com`. 
 ![alt text](screen17.png)
+
 On `www.example32b.com` and `www.example32c.co`m, CSP blocks inline JavaScript event handlers by default unless `unsafe-inline` is explicitly allowed (and no nonce applies to inline event attributes).
 
 ### Modify the Apache configutation
